@@ -1,4 +1,4 @@
 # 进入小程序
 
-![](./1.jpeg)
+<img src="https://github.com/lipd/ccm-notice/wiki/1.jpeg"  width="360"/>
 
